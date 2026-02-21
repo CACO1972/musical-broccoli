@@ -1,0 +1,8 @@
+{
+  "name": "HUMANA.AI — The Future of Dentistry",
+  "description": "An immersive digital experience for Clinica Miró's evolution into HUMANA.AI, featuring 3D visuals, cinematic narrative, and an empathetic AI dental assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
